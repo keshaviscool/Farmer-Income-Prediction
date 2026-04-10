@@ -1,0 +1,7 @@
+step,family,mape,delta_vs_pre_round2_best,improved_vs_pre_round2_best
+R2_S4_p25_w1.9_mid1.3,weight_schedule_sweep,21.654134065438406,-0.13046308213280966,True
+R2_S5_p25_w2.1_mid1.35,weight_schedule_sweep,21.693607390471755,-0.09098975709946089,True
+R2_S3_p20_w2.0_mid1.25,weight_schedule_sweep,21.732163989146592,-0.05243315842462337,True
+R2_S2_p20_w1.8_mid1.25,weight_schedule_sweep,21.805385427199866,0.020788279628650486,False
+R2_S1_p15_w1.7_mid1.2,weight_schedule_sweep,21.9498567068209,0.16525955924968372,False
+R2_S6_WeightedOOFBlend,weighted_oof_blend,22.244611518497944,0.4600143709267286,False

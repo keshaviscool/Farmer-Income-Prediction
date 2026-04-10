@@ -1,0 +1,9 @@
+metric,value
+rows_total,40774
+cols_total,116
+rows_train,28541
+rows_valid,6116
+rows_test,6117
+numeric_cols,77
+categorical_cols,39
+target_missing,0

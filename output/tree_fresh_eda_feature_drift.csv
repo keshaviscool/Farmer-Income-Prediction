@@ -1,0 +1,13 @@
+feature,importance,train_median,valid_median,train_p90,valid_p90,drift_iqr_scaled
+Zipcode_median_income,0.16911928355693817,13.76421831620775,13.76421831620775,14.151983508870947,14.151983508870947,0.0
+Village_median_income,0.0560905784368515,13.749371823835228,13.76421831620775,14.151983508870947,14.137594781770806,0.03737695549145646
+Non_Agriculture_Income,0.049280811101198196,100000.0,100004.0,402000.0,404800.0,1.6e-05
+rabi_seasons_agro_ecological_sub_zone_in_2022__northern_plain_and_central_highlands_including_aravallis_hot_semi_arid_ego_region,0.02219443768262863,0.0,0.0,0.0,0.0,0.0
+kharif_seasons_agro_ecological_sub_zone_in_2022__central_highlands_malwa_gujarat_plain_and_kathiawar_peninsula_semi_arid_eco_region,0.016328115016222,0.0,0.0,0.0,0.0,0.0
+kharif_seasons_agro_ecological_sub_zone_in_2022__northern_plain_and_central_highlands_including_aravallis_hot_semi_arid_ego_region,0.015314367599785328,0.0,0.0,0.0,0.0,0.0
+State_median_income,0.015115519054234028,13.809895824809669,13.809895824809669,14.038654909278163,14.038654909278163,0.0
+rabi_seasons_agro_ecological_sub_zone_in_2021__central_highlands_malwa_gujarat_plain_and_kathiawar_peninsula_semi_arid_eco_region,0.015017830766737461,0.0,0.0,0.0,0.0,0.0
+state_te,0.014522237703204155,13.83160226146603,13.83160226146603,14.07223607013079,14.07223607013079,0.0
+City_median_income,0.013708775863051414,13.76421831620775,13.76421831620775,14.137594781770806,14.137594781770806,0.0
+kharif_seasons_agro_ecological_sub_zone_in_2020__northern_plain_and_central_highlands_including_aravallis_hot_semi_arid_ego_region,0.013244292698800564,0.0,0.0,0.0,0.0,0.0
+rabi_seasons_agro_ecological_sub_zone_in_2021__northern_plain_and_central_highlands_including_aravallis_hot_semi_arid_ego_region,0.01284356415271759,0.0,0.0,0.0,0.0,0.0

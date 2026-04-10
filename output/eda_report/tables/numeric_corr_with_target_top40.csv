@@ -1,0 +1,41 @@
+feature,abs_corr_with_target
+Non_Agriculture_Income,0.9391293613566709
+Total_Land_For_Agriculture,0.09118207626445562
+perc_of_pop_living_in_hh_electricity,0.05702742841587395
+eda_has_nonagri_income,0.04288235210430549
+Rabi Seasons Seasonal average groundwater replenishment rate (cm) in 2020,0.03412108739181575
+Kharif Seasons  Seasonal average groundwater replenishment rate (cm) in 2022,0.032728020297346956
+Kharif Seasons Kharif Season Irrigated area in 2021,0.03017977695849114
+Rabi Seasons  Season Irrigated area in 2022,0.03017977695849114
+Rabi Seasons Seasonal average groundwater replenishment rate (cm) in 2021,0.029443122194081246
+Rabi Seasons Seasonal average groundwater thickness (cm) in 2020,0.029441639174758914
+KO22-Village score based on socio-economic parameters (0 to 100),0.027353542773082724
+ Village score based on socio-economic parameters (0 to 100),0.027351789067360584
+ Village score based on socio-economic parameters (Non normalised),0.02735124537598443
+Kharif Seasons Seasonal average groundwater replenishment rate (cm) in 2021,0.02666587632477135
+Rabi Seasons Agricultural Score in 2022,0.025516757857714588
+Rabi Seasons Seasonal average groundwater thickness (cm) in 2021,0.025470885657710482
+Kharif Seasons  Seasonal average groundwater thickness (cm) in 2022,0.025026975428033248
+Kharif Seasons Seasonal average groundwater thickness (cm) in 2020,0.024760119151766923
+Kharif Seasons Seasonal average groundwater replenishment rate (cm) in 2020,0.02343810057823526
+Avg_Disbursement_Amount_Bureau,0.023180479616980006
+Kharif Seasons Seasonal average groundwater thickness (cm) in 2021,0.022281549258452993
+Rabi Seasons Seasonal average groundwater thickness (cm) in 2022,0.022183679670408036
+Kharif Seasons Agricultural Score in 2020,0.021235413598119784
+K022-Proximity to nearest mandi (Km),0.020638641249872476
+R022-Seasonal Average Rainfall (mm),0.02002630894979953
+Kharif Seasons Kharif Season Irrigated area in 2020,0.019472047093299954
+K022-Proximity to nearest railway (Km),0.018632813033261784
+Kharif Seasons Agricultural Score in 2021,0.01740432738976362
+eda_rabi_rainfall_trend_22_21,0.01722994875455382
+Rabi Seasons Agricultural Score in 2021,0.01717379778393516
+eda_kharif_rainfall_trend_22_21,0.01708822212037116
+Rabi Seasons Kharif Season Irrigated area in 2021,0.016636286253443846
+K022-Seasonal Average Rainfall (mm),0.015960198140858126
+Perc_of_house_with_6plus_room,0.01461888933512796
+Kharif Seasons  Cropping density in 2022,0.013883317083166999
+Rabi Seasons Seasonal average groundwater replenishment rate (cm) in 2022,0.013632103360935186
+Households_with_improved_Sanitation_Facility,0.01305682012432006
+Kharif Seasons Cropping density in 2020,0.01273625098002153
+K022-Total Geographical Area (in Hectares)-,0.012359797377152239
+mat_roof_Metal_GI_Asbestos_sheets,0.011739542604602082

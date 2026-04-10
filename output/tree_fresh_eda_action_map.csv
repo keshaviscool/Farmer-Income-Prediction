@@ -1,0 +1,4 @@
+step,hypothesis,expected_effect
+I1_LowTargetWeighted_XGB,MAPE denominator pressure on lower target band is under-optimized.,Increase APE<=10 share on lower and medium targets.
+I2_RegimeCalibrated_XGB,Global model has regime-wise bias in prediction scale.,Reduce median/p90 APE by correcting local calibration.
+I3_OOF_XGB_Blend,Different XGB settings capture complementary patterns.,Small but stable MAPE drop via robust blend.

@@ -1,0 +1,5 @@
+step,family,mape,delta_vs_pre_round4_best,improved_vs_pre_round4_best
+R4_O3_ResidualDownweight,outlier_handling,21.53908499084481,-0.005121169921299185,True
+R4_O4_FeatureWinsor_1_99.5,outlier_handling,21.609681380272587,0.06547521950647806,False
+R4_O2_WinsorizeTarget_p99.5,outlier_handling,21.635781835016978,0.0915756742508691,False
+R4_O1_RemoveTargetOutliers_p99.5,outlier_handling,21.740167587874726,0.19596142710861741,False

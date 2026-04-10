@@ -1,0 +1,5 @@
+step,mape,delta_vs_pre_round5_best,improved_vs_pre_round5_best
+R5_GlobalWeightedRef,21.691207736174785,0.15212274532997583,False
+R5_S1_TwoSegmentSpecialist,21.91151927491551,0.37243428407069956,False
+R5_S2_HardSegmentOnly,21.992826611774507,0.45374162092969783,False
+R5_S3_HardSegmentResidual,21.993085319196055,0.4540003283512455,False

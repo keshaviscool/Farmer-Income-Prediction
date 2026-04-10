@@ -1,0 +1,31 @@
+file_name,category,title,detail
+g01_feature_type_composition_pie.png,quality,Feature Type Composition,Numeric vs categorical split
+g02_missingness_top20.png,quality,Missingness Top 20,Highest missing columns
+g04_target_distribution_raw.png,target,Target Distribution Raw,Right-skew check
+g05_target_distribution_log1p.png,target,Target Distribution log1p,Stabilized scale
+g06_corr_heatmap_top_numeric.png,numeric-target,Correlation Heatmap,Top correlated numeric features
+g07_target_vs_non_agriculture_income.png,numeric-target,Target vs Non_Agriculture_Income,Scatter with trend line
+g08_target_vs_total_land_for_agriculture.png,numeric-target,Target vs Total_Land_For_Agriculture,Scatter with trend line
+g09_target_vs_perc_of_pop_living_in_hh_electricity.png,numeric-target,Target vs perc_of_pop_living_in_hh_electricity,Scatter with trend line
+g10_target_vs_rabi_seasons_seasonal_average_groundwater_replenishment_rate_cm_in_2020.png,numeric-target,Target vs Rabi Seasons Seasonal average groundwater replenishment rate (cm) in 2020,Scatter with trend line
+g11_target_vs_kharif_seasons_seasonal_average_groundwater_replenishment_rate_cm_in_2022.png,numeric-target,Target vs Kharif Seasons  Seasonal average groundwater replenishment rate (cm) in 2022,Scatter with trend line
+g12_target_vs_rabi_seasons_season_irrigated_area_in_2022.png,numeric-target,Target vs Rabi Seasons  Season Irrigated area in 2022,Scatter with trend line
+g12_finance_hexbin_no_of_active_loan_in_bureau.png,finance,No_of_Active_Loan_In_Bureau vs Target,Density relationship
+g13_finance_hexbin_avg_disbursement_amount_bureau.png,finance,Avg_Disbursement_Amount_Bureau vs Target,Density relationship
+g14_finance_hexbin_non_agriculture_income.png,finance,Non_Agriculture_Income vs Target,Density relationship
+g15_finance_hexbin_total_land_for_agriculture.png,finance,Total_Land_For_Agriculture vs Target,Density relationship
+g16_agri_shift_k022_seasonal_average_rainfall_mm.png,agri-temporal,Kharif Rainfall 2022 vs 2021,Year-over-year shift pattern
+g17_agri_shift_r022_seasonal_average_rainfall_mm.png,agri-temporal,Rabi Rainfall 2022 vs 2021,Year-over-year shift pattern
+g18_tempmean_vs_target_k022_ambient_temperature_min_max.png,agri-temporal,Temp Mean vs Target (K022-Ambient temperature (min & max)),Parsed climate feature behavior
+g19_tempmean_vs_target_r022_ambient_temperature_min_max.png,agri-temporal,Temp Mean vs Target (R022-Ambient temperature (min & max)),Parsed climate feature behavior
+g20_tempmean_vs_target_k021_ambient_temperature_min_max.png,agri-temporal,Temp Mean vs Target (K021-Ambient temperature (min & max)),Parsed climate feature behavior
+g21_tempmean_vs_target_r021_ambient_temperature_min_max.png,agri-temporal,Temp Mean vs Target (R021-Ambient temperature (min & max)),Parsed climate feature behavior
+g22_mean_target_by_state.png,geo-demo,Mean Target by State,Top group comparison
+g23_mean_target_by_region.png,geo-demo,Mean Target by REGION,Top group comparison
+g24_mean_target_by_sex.png,geo-demo,Mean Target by SEX,Top group comparison
+g25_mean_target_by_marital_status.png,geo-demo,Mean Target by MARITAL_STATUS,Top group comparison
+g26_distribution_farmerid.png,numeric-distribution,Distribution of FarmerID,Shape and spread
+g27_distribution_non_agriculture_income.png,numeric-distribution,Distribution of Non_Agriculture_Income,Shape and spread
+g28_distribution_avg_disbursement_amount_bureau.png,numeric-distribution,Distribution of Avg_Disbursement_Amount_Bureau,Shape and spread
+g29_distribution_zipcode.png,numeric-distribution,Distribution of Zipcode,Shape and spread
+g30_distribution_unnamed_0.png,numeric-distribution,Distribution of Unnamed: 0,Shape and spread

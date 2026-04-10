@@ -1,0 +1,117 @@
+column,missing_pct
+Avg_Disbursement_Amount_Bureau,43.34379751802619
+Location,35.60847598960122
+Ownership,35.60847598960122
+Address type,35.60847598960122
+perc_Households_do_not_have_KCC_With_The_Credit_Limit_Of_50k,0.38504929612007655
+Women_15_19_Mothers_or_Pregnant_at_time_of_survey,0.38504929612007655
+Perc_of_house_with_6plus_room,0.38504929612007655
+Households_with_improved_Sanitation_Facility,0.38504929612007655
+perc_of_Wall_material_with_Burnt_brick,0.38504929612007655
+mat_roof_Metal_GI_Asbestos_sheets,0.38504929612007655
+perc_Households_with_Pucca_House_That_Has_More_Than_3_Rooms,0.38504929612007655
+perc_of_pop_living_in_hh_electricity,0.38504929612007655
+Total_Land_For_Agriculture,0.14960514053073037
+Kharif Seasons Agro Ecological Sub Zone in 2020,0.0
+Kharif Seasons Type of water bodies in hectares 2020,0.0
+Kharif Seasons Kharif Season Irrigated area in 2020,0.0
+Kharif Seasons Type of soil in 2020,0.0
+Kharif Seasons Agricultural Score in 2020,0.0
+Kharif Seasons Agricultural performance in 2020,0.0
+Kharif Seasons Cropping density in 2020,0.0
+Unnamed: 0,0.0
+Kharif Seasons Seasonal average groundwater replenishment rate (cm) in 2021,0.0
+Kharif Seasons Seasonal average groundwater thickness (cm) in 2021,0.0
+Kharif Seasons Agro Ecological Sub Zone in 2021,0.0
+Kharif Seasons Type of soil in 2021,0.0
+Kharif Seasons Agricultural Score in 2021,0.0
+Kharif Seasons Agricultural performance in 2021,0.0
+Kharif Seasons Cropping density in 2021,0.0
+Kharif Seasons Kharif Season Irrigated area in 2021,0.0
+Rabi Seasons Seasonal average groundwater replenishment rate (cm) in 2021,0.0
+Rabi Seasons Seasonal average groundwater thickness (cm) in 2021,0.0
+Rabi Seasons Agro Ecological Sub Zone in 2021,0.0
+Rabi Seasons Type of water bodies in hectares 2021,0.0
+Rabi Seasons Type of soil in 2021,0.0
+Kharif Seasons Type of water bodies in hectares 2021,0.0
+Kharif Seasons Seasonal average groundwater replenishment rate (cm) in 2020,0.0
+Kharif Seasons Seasonal average groundwater thickness (cm) in 2020,0.0
+Rabi Seasons Agricultural performance in 2021,0.0
+eda_kharif_rainfall_trend_22_21,0.0
+eda_temp_mean__r020ambienttemperatureminmax,0.0
+eda_temp_mean__r021ambienttemperatureminmax,0.0
+eda_temp_mean__k021ambienttemperatureminmax,0.0
+eda_temp_mean__r022ambienttemperatureminmax,0.0
+eda_temp_mean__k022ambienttemperatureminmax,0.0
+eda_has_nonagri_income,0.0
+eda_has_active_loan,0.0
+__split__,0.0
+Target_Variable/Total Income,0.0
+ Road density (Km/ SqKm),0.0
+ Land Holding Index source (Total Agri Area/ no of people),0.0
+" Village category based on socio-economic parameters (Good, Average, Poor)",0.0
+ Village score based on socio-economic parameters (0 to 100),0.0
+ Village score based on socio-economic parameters (Non normalised),0.0
+ Night light index,0.0
+Rabi Seasons Seasonal average groundwater replenishment rate (cm) in 2020,0.0
+Rabi Seasons Seasonal average groundwater thickness (cm) in 2020,0.0
+Rabi Seasons Agro Ecological Sub Zone in 2020,0.0
+Rabi Seasons Type of water bodies in hectares 2020,0.0
+Rabi Seasons Type of soil in 2020,0.0
+Rabi Seasons Agricultural Score in 2020,0.0
+Rabi Seasons Agricultural performance in 2020,0.0
+Rabi Seasons Cropping density in 2020,0.0
+Rabi Seasons Kharif Season Irrigated area in 2020,0.0
+Rabi Seasons Agricultural Score in 2021,0.0
+Rabi Seasons Type of soil in 2022,0.0
+Rabi Seasons Cropping density in 2021,0.0
+K022-Nearest Mandi Name,0.0
+K021-Seasonal Average Rainfall (mm),0.0
+R022-Ambient temperature (min & max),0.0
+R022-Seasonal Average Rainfall (mm),0.0
+"R022-Village category based on Agri parameters (Good, Average, Poor)",0.0
+K022-Ambient temperature (min & max),0.0
+K022-Seasonal Average Rainfall (mm),0.0
+"K022-Village category based on socio-economic parameters (Good, Average, Poor)",0.0
+KO22-Village score based on socio-economic parameters (0 to 100),0.0
+K022-Proximity to nearest railway (Km),0.0
+K022-Proximity to nearest mandi (Km),0.0
+"K022-Village category based on Agri parameters (Good, Average, Poor)",0.0
+R021-Seasonal Average Rainfall (mm),0.0
+Non_Agriculture_Income,0.0
+No_of_Active_Loan_In_Bureau,0.0
+MARITAL_STATUS,0.0
+VILLAGE,0.0
+DISTRICT,0.0
+Zipcode,0.0
+CITY,0.0
+SEX,0.0
+REGION,0.0
+State,0.0
+K021-Ambient temperature (min & max),0.0
+R021-Ambient temperature (min & max),0.0
+Rabi Seasons Kharif Season Irrigated area in 2021,0.0
+Kharif Seasons  Seasonal average groundwater thickness (cm) in 2022,0.0
+Rabi Seasons Seasonal average groundwater replenishment rate (cm) in 2022,0.0
+Rabi Seasons Seasonal average groundwater thickness (cm) in 2022,0.0
+Rabi Seasons Agro Ecological Sub Zone in 2022,0.0
+Rabi Seasons Type of water bodies in hectares 2022,0.0
+FarmerID,0.0
+Rabi Seasons Agricultural Score in 2022,0.0
+Rabi Seasons Agricultural performance in 2022,0.0
+Rabi Seasons Cropping density in 2022,0.0
+Rabi Seasons  Season Irrigated area in 2022,0.0
+Kharif Seasons  Seasonal average groundwater replenishment rate (cm) in 2022,0.0
+Kharif Seasons  Agro Ecological Sub Zone in 2022,0.0
+R020-Seasonal Average Rainfall (mm),0.0
+Kharif Seasons  Type of water bodies in hectares 2022,0.0
+Kharif Seasons  Type of soil in 2022,0.0
+Kharif Seasons  Agricultural Score in 2022,0.0
+Kharif Seasons  Agricultural performance in 2022,0.0
+Kharif Seasons  Cropping density in 2022,0.0
+Kharif Seasons  Irrigated area in 2022,0.0
+K022-Net Agri area (% of total geog area)-,0.0
+K022-Net Agri area (in Ha)-,0.0
+K022-Total Geographical Area (in Hectares)-,0.0
+R020-Ambient temperature (min & max),0.0
+eda_rabi_rainfall_trend_22_21,0.0

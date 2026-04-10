@@ -1,0 +1,16 @@
+{
+  "input": "/Users/keshavsharmaog/Downloads/KDAG Intras '26/ps/train.csv",
+  "target_column": "Target_Variable/Total Income",
+  "random_state": 42,
+  "fractions": {
+    "train": 0.7,
+    "valid": 0.15,
+    "test": 0.15
+  },
+  "rows": {
+    "train": 28541,
+    "valid": 6116,
+    "test": 6117,
+    "total": 40774
+  }
+}

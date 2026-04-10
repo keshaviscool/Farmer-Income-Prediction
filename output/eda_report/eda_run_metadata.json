@@ -1,0 +1,8 @@
+{
+  "input_dir": "output/common_splits",
+  "output_dir": "output/eda_report",
+  "target_column": "Target_Variable/Total Income",
+  "rows_total": 40774,
+  "columns_total": 116,
+  "graphs_generated": 12
+}

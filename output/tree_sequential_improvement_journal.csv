@@ -1,0 +1,4 @@
+step,hypothesis,mape,delta_vs_pre_seq_best,improved_vs_pre_seq_best
+I1_LowTargetWeighted_XGB,Lower target rows need more emphasis for MAPE.,21.784597147571215,-0.6304229654047404,True
+I3_OOFXGB_Blend,Complementary XGB variants reduce generalization error.,22.445349053918726,0.030328940942769833,False
+I2_RegimeCalibrated_XGB,Local calibration fixes regime-wise bias.,25.184065219563397,2.7690451065874413,False
